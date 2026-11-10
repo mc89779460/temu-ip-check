@@ -1,0 +1,22 @@
+# Keys and passwords never go in a repo
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# Interview recordings and raw notes with real names stay on your laptop
+recordings/
+private/
+
+# Computer and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Downloads and installs
+*.zip
+node_modules/
