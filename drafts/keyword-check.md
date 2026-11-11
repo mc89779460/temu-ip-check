@@ -1,12 +1,17 @@
 # Keyword Check
 
-Next: sheet-builder
+**Next: sheet-builder**
 
-## Title
-Clean — zero matches against the trademark keyword list.
+## Title check
 
-## Image text
-Missing: image text not checked
+Title: "Casual White Tee with Sunflower Art and Sun Graphic — Everyday Summer Woven Shirt"
+
+Result: No matches. The title has zero matches with the trademark keyword list.
+
+## Image text check
+
+Missing: image text not checked (this model does not support image input).
 
 ## Matched words
+
 None found.

@@ -1,18 +1,17 @@
-# IP Check Sheet: Sunflower-Tee Package
+# IP Check Sheet: sunflower-tee-001
 
 | Reference photo | New image |
 | --- | --- |
 | ![reference](../sources/reference.png) | ![new](../sources/design.png) |
 
-**Title (Draft):** White Tee with Sunflower Print and Happy Sun Graphic — Casual Summer Top
+**Title (Draft):** Casual White Tee with Sunflower Art and Sun Graphic — Everyday Summer Woven Shirt
 
-**Keyword check:** Title clean — zero matches against the trademark keyword list.
+**Keyword check:** Title: no matches with the trademark keyword list. Image text: not checked (missing — this model does not support image input).
 
 **Spec check:** not run yet
 
 **Flagged risks:**
 
-- Image text not checked — the keyword check sheet reports the text inside the image has not been verified against the trademark keyword list.
-- Reference image is a sample, made up for testing, not a real listing.
+- Image text was not scanned for trademark words — the image-text portion of the keyword check is incomplete. Confirm by eye that no text in the redrawn image matches the trademark keyword list.
 
 **Designer decision (approve or drop):** ________
