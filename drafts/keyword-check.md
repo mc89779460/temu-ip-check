@@ -1,17 +1,12 @@
+Next: sheet-builder
+
 # Keyword Check
 
-**Next: sheet-builder**
+**Result: Pass**
 
-## Title check
+Checked the draft title and the image text against the trademark keyword list.
 
-Title: "Casual White Tee with Sunflower Art and Sun Graphic — Everyday Summer Woven Shirt"
+- **Title** (`drafts/title.md`): White Sunflower Print Tee Shirt — Bright Summer Casual Top with Sun Artwork
+- **Image text** (`sources/image-text.md`): SUNNY DAYS
 
-Result: No matches. The title has zero matches with the trademark keyword list.
-
-## Image text check
-
-Missing: image text not checked (this model does not support image input).
-
-## Matched words
-
-None found.
+No trademark keyword matches found in either the title or the image text.

@@ -26,8 +26,8 @@ Not built yet: file-spec-checker and handoff-checker. They come after this path 
 
 ## Folders
 
-- `design`: my system design, `milestone-2-draft.md`. Read it, never change it.
-- `sources`: the inputs: `reference.png`, `reference-link.md`, `design.png`, `trademark-keywords.md`. Right now these are made-up sample inputs for testing. Swap in real ones when they come in.
+- `design`: my system design, `milestone-2-final.md` (the older `milestone-2-draft.md` is kept for history). Read it, never change it.
+- `sources`: the inputs: `reference.png`, `reference-link.md`, `design.png`, `image-text.md` (the text in the image, typed in by the designer), `trademark-keywords.md`. Right now these are made-up sample inputs for testing. Swap in real ones when they come in.
 - `drafts`: handoffs between agents: `title.md`, `keyword-check.md`.
 - `outputs`: the finished result: `check-sheet.md`.
 

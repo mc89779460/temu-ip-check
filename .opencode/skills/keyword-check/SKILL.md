@@ -7,7 +7,7 @@ description: Steps for catching trademark words in the title and the image text 
 
 Used by: keyword-checker
 
-1. Read the title, and write down any text that shows up in the image.
+1. Read the title and image-text.md. If image-text.md is missing, mark the image text Missing. Don't call it a pass.
 2. Compare every word to `sources/trademark-keywords.md`.
 3. Any match fails. List the word and where it was.
 4. Never say if an image is "too close." Only report matches.

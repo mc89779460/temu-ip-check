@@ -1,7 +1,7 @@
 # Draft Title
 
-**Draft:** Casual White Tee with Sunflower Art and Sun Graphic — Everyday Summer Woven Shirt
+**Draft:** White Sunflower Print Tee Shirt — Bright Summer Casual Top with Sun Artwork
 
 ## Draft
 
-Casual White Tee with Sunflower Art and Sun Graphic — Everyday Summer Woven Shirt
+White Sunflower Print Tee Shirt — Bright Summer Casual Top with Sun Artwork

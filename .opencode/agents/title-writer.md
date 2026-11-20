@@ -16,6 +16,7 @@ Inputs:
 - `sources/design.png`, the redrawn image from the designer
 - `sources/reference-link.md`, the TEMU link the designer pasted in
 - `drafts/keyword-check.md`, only if a title got sent back with a match
+- `sources/trademark-keywords.md`, our keyword list
 
 Steps:
 
@@ -25,6 +26,6 @@ Steps:
 
 Rules:
 
-- Write only `drafts/title.md`. Don't change any other file.
+- Read only the package folder (`sources`, `drafts`) and the keyword list. Write only `drafts/title.md`. Don't change any other file.
 - If `design.png` or `reference-link.md` is missing, write `Missing:` and the file name in `drafts/title.md` and stop.
 - Use only what's in the sources. Don't look anything up.

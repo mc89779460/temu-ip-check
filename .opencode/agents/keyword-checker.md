@@ -14,6 +14,7 @@ Your one job: compare the title and the image text to the trademark keyword list
 Inputs:
 
 - `drafts/title.md` from the Title Writer
+- `sources/image-text.md`, the text in the image typed in by the designer
 - `sources/design.png` from the designer
 - `sources/trademark-keywords.md`, our keyword list
 
@@ -26,6 +27,6 @@ Steps:
 Rules:
 
 - Write only `drafts/keyword-check.md`. Never change the title or the image.
-- If you can't read the text in the image, write `Missing: image text not checked` instead of guessing.
+- If `sources/image-text.md` is missing, write `Missing: image text not checked` instead of guessing. Never call it a pass.
 - If `trademark-keywords.md` is missing, write `Missing: trademark keyword list` and stop.
 - Never say if an image is "too close." Only report matches.
