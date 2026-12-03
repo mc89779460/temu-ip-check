@@ -1,12 +1,17 @@
-Next: sheet-builder
-
 # Keyword Check
 
-**Result: Pass**
+Next: sheet-builder
 
-Checked the draft title and the image text against the trademark keyword list.
+Not a pass — the image text has a trademark match. The title is clean; the match is only in the image text, so forward the package to the Sheet Builder for the designer to review.
 
-- **Title** (`drafts/title.md`): White Sunflower Print Tee Shirt — Bright Summer Casual Top with Sun Artwork
-- **Image text** (`sources/image-text.md`): SUNNY DAYS
+Title checked: Women's Daisy Flower Graphic Cotton Tee — Yellow Bloom Print Crewneck T-Shirt with Morning Bloom Motif
 
-No trademark keyword matches found in either the title or the image text.
+**Title:** Pass (no matches)
+
+**Image text:** Match — "SNOOPY" (image text: "MORNING BLOOM WITH SNOOPY")
+
+## Matches
+
+| Word | Where it was |
+| --- | --- |
+| SNOOPY | Image text |

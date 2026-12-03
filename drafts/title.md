@@ -1,7 +1,3 @@
 # Draft Title
 
-**Draft:** White Sunflower Print Tee Shirt — Bright Summer Casual Top with Sun Artwork
-
-## Draft
-
-White Sunflower Print Tee Shirt — Bright Summer Casual Top with Sun Artwork
+**Draft:** Women's Daisy Flower Graphic Cotton Tee — Yellow Bloom Print Crewneck T-Shirt with Morning Bloom Motif

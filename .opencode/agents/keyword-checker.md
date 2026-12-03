@@ -2,7 +2,9 @@
 description: Checks the draft title and the text in the image against the trademark keyword list, using the Keyword Check skill
 mode: subagent
 permission:
-  edit: allow
+  edit:
+    "*": deny
+    "drafts/keyword-check.md": allow
   bash: deny
   webfetch: deny
 ---
@@ -23,6 +25,7 @@ Steps:
 1. Follow the keyword-check skill.
 2. Save the result in `drafts/keyword-check.md`: Pass, or a list of each matched word and where it was (title or image).
 3. On the first line, write who it goes to next: `Next: title-writer` if the title had a match, otherwise `Next: sheet-builder`.
+4. Copy the title you checked, word for word, on a line that starts with `Title checked:`. Don't fix or shorten it.
 
 Rules:
 
