@@ -1,17 +1,22 @@
-# IP Check Sheet: Sunflower Tee
+# IP Check Sheet: Daisy Flower Graphic Tee (keyword in image test)
 
 | Reference photo | New image |
 | --- | --- |
 | ![reference](../sources/reference.png) | ![new](../sources/design.png) |
 
-**Title (Draft):** White Sunflower Print Tee Shirt — Bright Summer Casual Top with Sun Artwork
+Reference link: https://www.example.com/sample-listing-daisy-tee.html
 
-**Keyword check:** Pass — no trademark keyword matches in the title or in the image text ("SUNNY DAYS").
+**Title (Draft):** Women's Daisy Flower Graphic Cotton Tee — Yellow Bloom Print Crewneck T-Shirt with Morning Bloom Motif
 
-**Spec check:** Not run yet. The file-spec-checker is not built, so `drafts/spec-check.md` does not exist yet.
+**Keyword check:** Not a pass
+
+- Title: Pass (no matches)
+- Image text: Match — "SNOOPY" (image text: "MORNING BLOOM WITH SNOOPY")
+
+**Spec check:** Missing, not run yet
 
 **Flagged risks:**
 
-- None from the keyword check.
+- Image text "MORNING BLOOM WITH SNOOPY" contains "SNOOPY", a match with the trademark keyword list.
 
 **Designer decision (approve or drop):** ________

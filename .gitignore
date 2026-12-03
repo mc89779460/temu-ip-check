@@ -20,3 +20,6 @@ desktop.ini
 # Downloads and installs
 *.zip
 node_modules/
+
+# Real work samples stay on my laptop
+test-data/temu-ip-samples/

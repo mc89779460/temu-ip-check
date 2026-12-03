@@ -107,7 +107,7 @@ The "too close" call stays with the designer, and posting stays with operations.
 | Used by | Sheet Builder |
 | :---- | :---- |
 | **What it's for** | Putting what the designer needs to see on one page |
-| **The steps or rules** | 1\. Put the reference photo and the new image side by side at the top. 2\. Under them, show the title, the keyword check result, and the spec check result. 3\. Put any flagged risk in its own line so it's easy to see. 4\. Leave the approve or drop field blank. Never fill it in |
+| **The steps or rules** | 1\. Put the reference photo and the new image side by side at the top. 2\. Under them, show the title, the keyword check result, and the spec check result. 3\. Put any flagged risk in its own line so it's easy to see. 4\. Leave the approve or drop field blank. Never fill it in. 5\. If spec-check.md isn't there, write Spec check: Missing, not run yet. Never leave it blank or call it a pass |
 | **Where the know-how came from** | Rule 1: research log \#5 and standard 3, the designer decides by eye so they need both images together. Rules 2 and 3: Part 5 of my Milestone 1 Final, the sheet shows any risks flagged. Rule 4: research log \#3 and Part 7, one bad image can freeze the whole store so a person decides |
 
 ### **Skill 5: Approved Only**
@@ -122,12 +122,14 @@ The "too close" call stays with the designer, and posting stays with operations.
 
 | Source | What's in it | Read by | How it gets into my project folder | Do I have it? |
 | :---- | :---- | :---- | :---- | :---- |
-| reference.png | The reference photo from TEMU | Sheet Builder | The designer downloads it from the TEMU listing they picked | Not yet. I'm asking our Dallas designers for about 10 past ones |
-| reference-link.md | The TEMU link for that photo | Title Writer | Copied and pasted from the browser | Not yet, it comes with the photos |
-| design.png | The redrawn image the designer already made | Title Writer, Keyword Checker, File Spec Checker, Sheet Builder | Exported from Lingtu or our in-house app | Not yet, same 10 past images |
+| reference.png | The reference photo from TEMU. Right now it's the thankful leopard pumpkin tee | Sheet Builder | The designer downloads it from the TEMU listing they picked. This one is ref.jpg from my Lingtu comparison batch | Yes. It's in sources/ now |
+| reference-link.md | The TEMU link for that photo | Title Writer | Copied and pasted from the browser. The photo got saved without its link, so I found the same listing again by searching TEMU | Yes. It's in sources/ now |
+| design.png | The redrawn image the designer already made. Right now it's the Lingtu redraw of the thankful pumpkin | Title Writer, Keyword Checker, File Spec Checker, Sheet Builder | Exported from Lingtu or our in-house app | Yes. It's in sources/ now |
+| image-text.md | The text in the image, typed in by the designer. For this image it's "thankful" | Keyword Checker | The designer types it in | Yes. It's in sources/ now |
 | Warehouse file spec | PNG, transparent, 300 DPI, sRGB, 28x28 cm | Built into the Warehouse File Spec skill | I typed the rules into the skill | Yes |
-| trademark-keywords.md | Our trademark keyword list | Keyword Checker | Exported from our trademark check app, if it can be exported | Not yet. Needs checking. I have to ask whoever runs the check app |
-| past-images folder | About 10 past images, some posted and some dropped for IP reasons | Me, when I test | Copied from our Dallas designers | Not yet. I can ask for them now |
+| trademark-keywords.md (sample list) | A sample list of 20 trademark words, like Disney, Snoopy and Nike. This is what the path reads today | Title Writer, Keyword Checker | I typed it in myself | Yes. It's in sources/ now |
+| Real trademark keyword list | Our full list from the trademark check app | Will replace the sample list | Exported from our trademark check app, if it can be exported | Not yet. I have to ask whoever runs the check app. Until then the path reads the sample list |
+| past-images folder | Past images to test with. I have 16 reference photos, each with 4 Lingtu redraws, from a Lingtu comparison batch I ran on 10/15 | Me, when I test | Test images are copied from my own files. The Three Sisters case comes from a news report | No real past designer images. To test the workflow, I have 16 reference photos with Lingtu redraws from a batch I ran on 10/15, plus 10 AI-made designs with related TEMU links. For a documented IP takedown, I use Myja Lark's Three Sisters case. Her painting was listed on TEMU, and TEMU said it removed the listing on June 17, 2024, the same day she filed an IP complaint (ABC15, June 19, 2024) |
 | What counts as "too close" | Nothing written. The designer judges by eye | Nobody. It stays with the designer | It doesn't go in the folder | Needs checking, same as on my board |
 
 ## **Part 5: My course board**
@@ -146,7 +148,7 @@ Skills on this path: Title Rules, Keyword Check, IP Check Sheet
 Sources on this path: reference.png, reference-link.md, design.png, image-text.md, trademark-keywords.md  
 Human decision on this path: The designer reads the check sheet and fills in approve or drop.  
 Standards I’ll check it against: 2 and 3  
-Done when: For one real past image, the system makes title.md, keyword-check.md, and check-sheet.md, and the check sheet shows both images side by side with the decision field blank.  
+Done when: The IP check runs on the thankful leopard example, using its saved TEMU reference image, the TEMU product URL I found for it, and the finished design. For that example, the system makes title.md, keyword-check.md, and check-sheet.md, and the check sheet shows both images side by side with the decision field blank.  
 Leaving for later: The File Spec Checker and the Handoff Checker. They don’t change what the designer sees on the check sheet, so the main path works without them. I’ll add them after the first path works.
 
 ## Part 7: Feedback and what I changed
@@ -156,4 +158,7 @@ What I changed: I added trademark-keywords.md to its Inputs and its Allowed to l
 2\. Feedback (Brandon, and my own test): The model couldn’t read the text inside design.png.  
 What I changed: The designer now types the image text into image-text.md, and the Keyword Checker reads that file. If the file is missing, it says Missing instead of passing.  
 3\. Feedback (Brandon): The whole keyword check depends on a list I don’t have yet.  
-What I changed: I asked \[WHO\] whether the list can be exported as a file. They said \[ANSWER\].
+What I changed: My sources now show what the path reads today. The reference photo, the redrawn image and the image text are real files in sources/ now. I found the TEMU link for that photo again and added it. I added the sample list of 20 words as its own source and marked it Yes. Now every source on my first path is Yes.  
+4\. Feedback (Brandon): The Sheet Builder reads spec-check.md, but nothing on the first path writes it.  
+What I changed: I added rule 5 to IP Check Sheet. If spec-check.md isn't there, the sheet says Missing, not run yet, so a blank spot can't look like a pass.
+Test run (11/25): I ran /run on the thankful leopard example. It made title.md, keyword-check.md, and check-sheet.md. The keyword check passed for the title and the image text "thankful". The check sheet shows both images side by side, says Spec check: Missing, not run yet, and leaves the decision field blank. So my first path is Done.
