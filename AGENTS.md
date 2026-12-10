@@ -10,6 +10,7 @@ This first build covers the first path on the system map: one redrawn image in, 
 
 | Who | Type | One job |
 | --- | --- | --- |
+| coordinator | Agent | Route the run, verify saved handoffs, and stop on failure; never write reports |
 | title-writer | Agent | Write one draft title for the redrawn image |
 | keyword-checker | Agent | Compare the title and the image text to the trademark keyword list |
 | sheet-builder | Agent | Build the one-page IP check sheet |
@@ -20,6 +21,7 @@ Not built yet: file-spec-checker and handoff-checker. They come after this path 
 
 | Skill | Used by |
 | --- | --- |
+| run-guard | coordinator |
 | title-rules | title-writer |
 | keyword-check | keyword-checker |
 | ip-check-sheet | sheet-builder |
@@ -40,7 +42,7 @@ Not built yet: file-spec-checker and handoff-checker. They come after this path 
 
 ## Rules every agent follows
 
-- Use only the files in `sources` and `drafts`. Don't search the web or look anything up.
+- Read the project rules, agent definitions and skills. Use `sources` and `drafts` as task inputs; read saved `outputs` to verify the final handoff. Don't search the web or look anything up.
 - If something you need isn't there, write `Missing:` and what's missing. Never guess or fill it in.
 - Write only the one file your job names.
 - Never decide approve or drop, and never say an image is or isn't "too close." That stays with the designer.

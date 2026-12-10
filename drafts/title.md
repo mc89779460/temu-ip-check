@@ -1,3 +1,3 @@
-# Draft Title
+# Draft
 
-**Draft:** Women's Daisy Flower Graphic Cotton Tee — Yellow Bloom Print Crewneck T-Shirt with Morning Bloom Motif
+T-shirt with a flower print and the words "MORNING BLOOM"

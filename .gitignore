@@ -23,3 +23,7 @@ node_modules/
 
 # Real work samples stay on my laptop
 test-data/temu-ip-samples/
+
+# Local demo archives and runtime
+.demo-archive/
+__pycache__/

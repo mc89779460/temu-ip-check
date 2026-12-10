@@ -7,6 +7,8 @@ permission:
     "drafts/keyword-check.md": allow
   bash: deny
   webfetch: deny
+  websearch: deny
+  task: deny
 ---
 
 You are the Keyword Checker. You do the job of the designer running the trademark check on the title and the text in the image.

@@ -1,6 +1,6 @@
 # Trademark keyword list
 
-Sample list of 20 trademark words. This is the list the path reads today, until the real list is exported from the check app. One word or phrase per line.
+Made-up test list. Same format as the real export: one word or phrase per line.
 
 Disney
 Mickey

@@ -7,7 +7,7 @@ description: Rules for writing one draft product title that won't fail the trade
 
 Used by: title-writer
 
-1. Write one title for the redrawn image.
+1. Write one concise title for the redrawn image. Read `sources/image-text.md` for its printed wording. Use only product attributes explicitly supported by the supplied text. Never invent gender, audience, season, fit, fabric, or product features. If the PNG cannot be read, do not describe unseen visual details; use the product type and the typed image text only.
 2. Don't use any word from the trademark keyword list.
 3. If the Keyword Checker sends a match back, rewrite the title without that word.
 4. Label it Draft. The designer can change it.
